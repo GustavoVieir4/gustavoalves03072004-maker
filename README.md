@@ -15,9 +15,9 @@ Construindo meu caminho na área de Dados, com foco em aprendizado prático e pr
 Atuo como **Assistente Administrativo**, desenvolvendo atividades de **análise de dados e levantamentos estatísticos** na **Senatran/CGINE**. Trabalho com consultas SQL e análise de grandes bases, e estou aprofundando minhas habilidades para atuar profissionalmente em **Análise de Dados e BI**.
 
 - 🎓 Estudante de **Ciência de Dados**.
-- 🗃️ Experiência prática com **SQL, Impala, Hive e Excel**.
+- 🗃️ Experiência prática com **SQL, Impala, Hive, Excel e Power BI**.
 - 🐍 Aprendendo **Python** desde os fundamentos.
-- 📊 Evoluindo em **Power BI**, modelagem e DAX.
+- 📊 Aprofundando conhecimentos em **modelagem de dados e DAX**.
 - 🎯 Objetivo: construir um portfólio de projetos com dados públicos e soluções reproduzíveis.
 
 ### 🧰 Ferramentas e conhecimentos
@@ -25,7 +25,7 @@ Atuo como **Assistente Administrativo**, desenvolvendo atividades de **análise 
 | Já utilizo na prática | Estou desenvolvendo |
 | --- | --- |
 | SQL · Impala · Hive | Python · Pandas |
-| Excel · Análise de dados | Power BI · DAX |
+| Excel · Power BI · Análise de dados | Modelagem de dados · DAX |
 | Consultas e validação de informações | Git · GitHub · Portfólio |
 
 ### 🚀 Portfólio em construção
