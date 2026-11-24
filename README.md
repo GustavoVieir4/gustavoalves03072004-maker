@@ -37,7 +37,6 @@ Estou organizando meus primeiros projetos de dados. Eles serão publicados aqui 
 - **Dashboard de dados públicos:** tratamento, indicadores e visualizações em Power BI.
 - **Análise exploratória com Python:** limpeza, exploração e apresentação de resultados em uma base pública.
 
-> Os projetos acima são planos de estudo, não trabalhos concluídos.
 
 ### 📍 Próximos passos
 
