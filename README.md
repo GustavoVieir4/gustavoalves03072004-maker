@@ -38,12 +38,6 @@ Estou organizando meus primeiros projetos de dados. Eles serão publicados aqui 
 - **Análise exploratória com Python:** limpeza, exploração e apresentação de resultados em uma base pública.
 
 
-### 📍 Próximos passos
-
-- [ ] Consolidar os fundamentos de Python.
-- [ ] Desenvolver e documentar meu primeiro projeto no GitHub.
-- [ ] Aprimorar Power BI e aplicar SQL em análises públicas ou fictícias.
-
 ---
 
 <div align="center">
